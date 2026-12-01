@@ -1,110 +1,60 @@
-<p align="center"><img src="icon.png" width="88" alt="OPDS Reader"></p>
-
 # OPDS Reader
 
-[Русский](README.md) · [Download](https://github.com/Grimsel1/opds-reader/releases/tag/v0.5.50-en) · [Privacy Policy](https://grimsel1.github.io/opds-reader-privacy/privacy-en.html)
+[Русский](README.md)
 
-An Android reader with a personal library, adjustable page layout and text-to-speech. Open your local files, connect your own OPDS catalogs and follow new releases from favorite authors and series.
+![OPDS Reader](store-0.5.51/en-feature-graphic.png)
 
-**Android 8.0+ · English and Russian · Free, with no built-in ads or purchases**
+Read and listen to your favorite books, and keep up with their series. OPDS Reader brings together your personal library, a flexible reading view, an audiobook player and subscriptions to series and authors from your own OPDS catalogs.
 
-## Features
+**[Download OPDS Reader 0.5.51 for Android](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.51-en/OPDS-Reader-0.5.51.apk)**
 
-### Library and search
+[Google Play](https://play.google.com/store/apps/details?id=ru.grimsel.opdsreader.play) · [RuStore](https://www.rustore.ru/catalog/app/ru.grimsel.opdsreader)
 
-- Books, Authors and Series views, covers, descriptions, favorites, collections, filters, sorting, grid and list layouts.
-- Series order by part number and matching of local files with catalog records to merge duplicates.
-- File import and user-selected folder scanning through Android's system picker. Choose a download folder and reconnect moved books while keeping notes.
-- Unified search across titles, authors, series, book text, quotes, bookmarks and notes, with links to the original passage.
-- Build the local full-text index when you choose. Optional semantic search uses a compatible provider and an embedding model.
-- Import available **ReadEra, Moon+, KOReader and FBReader** exports with previews, book matching and duplicate protection. Position transfer depends on the export; FBReader supports text bookmarks and quotes.
-- Reading status, history, statistics, last-book startup and a library widget. Automatically mark finished books, or turn this option off.
+<img src="store-0.5.51/en-01-library.png" width="23%" alt="library">
+<img src="store-0.5.51/en-02-reading.png" width="23%" alt="reading">
+<img src="store-0.5.51/en-03-series.png" width="23%" alt="series">
+<img src="store-0.5.51/en-04-new-books.png" width="23%" alt="new-books">
+<img src="store-0.5.51/en-05-audio.png" width="23%" alt="audio">
+<img src="store-0.5.51/en-06-search.png" width="23%" alt="search">
+<img src="store-0.5.51/en-07-notes.png" width="23%" alt="notes">
+<img src="store-0.5.51/en-08-catalog.png" width="23%" alt="catalog">
 
-### Catalogs and downloads
+[▶ Watch the promo](https://www.youtube.com/watch?v=QQCL9R0nnug)
 
-- Add your own **OPDS catalogs**, search books, authors and series, and download individual books or available series entries.
-- Sign in to sources that use a supported authentication method. Personal shelves and account access depend on the catalog.
-- Favorite authors and series, new-release subscriptions, manual checks and scheduled background checks, with known entries matched to the library.
-- Transfer books from **Calibre over Wi-Fi through a TLS gateway** and read adjacent Calibre metadata.
-- No books or online catalogs are preinstalled; users choose their sources.
+### 🔔 Keep up with the next book
+Follow a series you enjoy. The app periodically checks its connected catalog and collects books it discovers in the New books section. Follow authors too, to see additions to their bibliography.
+- Separate subscription lists for series and authors.
+- A feed of newly discovered books with links to their details.
+- Notifications about books the app finds, when enabled on your device.
 
-### Reading and controls
+### 📚 A library you can make your own
+Add files from your device or download books from your catalogs. Covers, authors, series, collections, favorites and reading statuses help you stay organized. Search across titles, authors, book text, quotes, bookmarks and notes. You choose when to build the full-text index, which stays on your device.
 
-- Pages or scrolling, page-turn effects, contents, in-book search, footnotes and a page thumbnail map.
-- Illustrations, tables, EPUB/FB2 publisher styles and fixed-layout EPUB3. Scripts from books are disabled.
-- Multiple app and page themes, custom fonts and backgrounds, font size, spacing, margins, hyphenation and columns.
-- Reading profiles, per-book preferences, scheduled themes, headers and footers.
-- Fullscreen reading, orientation lock, brightness gestures with a percentage indicator and extra dimming.
-- Custom tap zones, gestures, volume keys, keyboard, mouse and reading toolbar buttons.
-- E-Ink contrast, grayscale, reduced animation and refresh preferences. Hardware refresh depends on the device and the system API it provides.
+### 📖 A page that suits your reading
+Choose fonts, text size, colors, spacing and margins. Turn pages or scroll, navigate the table of contents, open footnotes and use the page map. Customize gestures, volume keys and appearance profiles, including a page-curl effect. Save separate reading settings for individual books.
 
-### PDF, DjVu and comics
+### 🎧 Listen as well as read
+Open audiobooks from files and folders, including MP3 and M4B. Use chapters, seeking, playback speed, bookmarks and a sleep timer. Background playback and HTTPS connections to Audiobookshelf and WebDAV are supported.
+Read text books aloud with Android voices or local speech engines, including Russian Silero after downloading its model. A speech queue and pronunciation settings are available.
 
-- PDF Fit width, Fill screen and Fit page modes, pinch zoom and panning.
-- Password-protected PDFs, crop, deskew, column reading order and text-layer tools.
-- Offline Russian/English OCR after the required language data is prepared.
-- Handwritten annotations and PDF export.
-- Supported **AcroForm** text fields, checkboxes, radio buttons and lists, with preview, saved drafts and a separate editable output copy.
-- DjVu and CBZ/CBR viewing, including RAR and RAR5 archives.
+### ✍️ Keep the passages that matter
+Save quotes, add notes and tags, and return to the original passage. Export your saved material when you need it elsewhere. Study tools include review cards with Anki export, dictionaries, translation and parallel reading of an original and its translation.
 
-### Quotes, notes and study
+### 📄 PDF, comics and more
+Read EPUB, FB2, TXT, HTML, MOBI, AZW, AZW3, DOCX, RTF, PDF, DjVu, CBZ and CBR. PDF tools include zoom, margin cropping, text recognition, handwritten annotations and supported form filling with export to a copy.
 
-- Bookmarks, highlights, quotes and notes, editing and links back to the source.
-- A shared knowledge center with search, tags, book filters and Markdown export.
-- Annotation import and export.
-- Study cards from excerpts, decks, spaced repetition and **Anki TSV** export.
-- Offline **StarDict** dictionaries, external dictionaries and Russian/English word-form lookup after optional dictionary data downloads.
+### ☁️ Move and preserve your library
+Back up books, catalogs, notes and settings. Optionally connect Mail.ru Cloud synchronization. Import supported exports from other readers with a preview and book matching, or use additional integrations for notes and reading records.
 
-### Translation and reading assistance
+Core reading works offline without a mandatory OPDS Reader account. There are no built-in ads or in-app purchases. The interface is available in English and Russian.
 
-- Selection and book translation, **DeepL** with your own key and compatible custom providers.
-- Parallel reading of an original and translation, manual links, automatic alignment and a result preview.
-- Configure a compatible AI provider with your HTTPS endpoint, model, key and optional embedding model. Connect **Ollama / LM Studio** through a secure TLS gateway.
-- Passage explanations, semantic search across selected books, questions about read excerpts, recaps and a character/event guide linked to quotations.
-- Sending text to an external provider requires consent. Quality depends on the model; a quotation does not rule out errors or spoilers.
+You add your own books and catalogs; none are preinstalled. Subscriptions require an available OPDS catalog with series or author information. Background check times and notification delivery depend on your network, permissions and Android restrictions. Optional services may require their own account or API key and operate under their own terms. DRM-protected books are not supported.
 
-### Speech and audiobooks
+### What’s new in 0.5.51
 
-- Installed Android voices and local **Supertonic 3** and Russian **Silero** narration after a separate model download, with word-stress processing for Silero.
-- Speed, volume, a sleep timer, book queue, pronunciation rules, dialogue voices and audio-focus preferences.
-- Background playback, system media controls and synthesized speech export to WAV.
-- **MP3, M4B, M4A, AAC, OGG, Opus, FLAC and WAV** audiobooks in the library: file and folder import, ordered tracks, covers and a separate listening position.
-- Embedded M4B chapters, 0.5–3× speed, seeking, audio bookmarks, a sleep timer, skip silence and a speech equalizer.
-- **Audiobookshelf and HTTPS WebDAV**: streaming, offline downloads and Audiobookshelf progress sync.
-- Link audio to text manually or using SRT/VTT; optional transcription sends audio to your selected provider after separate consent.
-- Exact fragment highlighting for EPUBs with publisher-supplied **SMIL timing**. Open embedded EPUB audio and video separately.
-
-### Backup and integrations
-
-- Local backups and optional **Mail.ru Cloud** synchronization.
-- Data categories, reading-position history and conflict resolution, notes, statistics, a speech queue and separate selection of book files.
-- Optional **Readwise, Notion and Joplin** connections.
-- **Hardcover** edition matching, manual status/progress updates, ratings and reviews, using your account and key.
-- **StoryGraph CSV** exchange with a matching preview; this is file exchange rather than direct account synchronization.
-
-### Formats and requirements
-
-**EPUB, FB2, TXT, HTML, MOBI, AZW, AZW3, DOCX, RTF, PDF, DjVu, CBZ and CBR.**
-
-Core reading works offline. Additional voices, OCR and dictionary data may need an initial download. Catalogs, cloud sync, translation and external integrations require a network and may require a separate account or personal key. External providers set their own terms and prices.
-
-DRM-protected books are not supported. Individual features depend on the document format and structure, selected engine and device.
-
-## Screenshots
-
-<p><a href="en-01-library.png"><img src="en-01-library.png" width="240" alt="Library"></a> <a href="en-02-reading.png"><img src="en-02-reading.png" width="240" alt="Reading"></a></p>
-<p><a href="en-03-pdf-ocr.png"><img src="en-03-pdf-ocr.png" width="240" alt="PDF and OCR"></a> <a href="en-04-parallel-reading.png"><img src="en-04-parallel-reading.png" width="240" alt="Parallel reading"></a></p>
-<p><a href="en-05-neural-voice.png"><img src="en-05-neural-voice.png" width="240" alt="Neural speech"></a> <a href="en-06-global-search.png"><img src="en-06-global-search.png" width="240" alt="Unified search"></a></p>
-<p><a href="en-07-knowledge.png"><img src="en-07-knowledge.png" width="240" alt="Quotes and notes"></a> <a href="en-08-read-along.png"><img src="en-08-read-along.png" width="240" alt="Read along"></a></p>
-
-## Install
-
-Open the [latest release](https://github.com/Grimsel1/opds-reader/releases/tag/v0.5.50-en), download **OPDS-Reader-0.5.50.apk**, open the file and follow the Android prompts. `SHA256SUMS.txt` is provided beside the APK for download integrity checks.
-
-## Feedback and terms
-
-Report issues through [Issues](https://github.com/Grimsel1/opds-reader/issues), including the app version, device, Android version, book format and reproduction steps.
-
-Developer: **@Grimsel** · [Stolstoluckii@gmail.com](mailto:Stolstoluckii@gmail.com)
-
-The app is distributed under the [usage license](LICENSE). The proprietary application source is not published. Third-party notices are available in the app.
+- Fixed freezes when syncing large libraries with Mail.ru Cloud.
+- Fixed shifted FB2 illustrations and image edges appearing on the next page.
+- Fixed a crash when closing PDFs.
+- Updated the audiobook player, backup and sync screens.
+- Added button icons and clearer highlighting of selected settings.
+- Simplified the library and subscriptions screens and enlarged bottom navigation labels.
