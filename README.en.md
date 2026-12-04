@@ -1,25 +1,12 @@
+<p align="center"><img src="icon.png" width="96" alt="OPDS Reader"></p>
+
 # OPDS Reader
 
-[Русский](README.md)
+[Русский](README.md) · [Download 0.5.52 for Android](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.52/OPDS-Reader-0.5.52.apk)
 
-![OPDS Reader](store-0.5.51/en-feature-graphic.png)
+![OPDS Reader](en-feature-graphic.png)
 
 Read and listen to your favorite books, and keep up with their series. OPDS Reader brings together your personal library, a flexible reading view, an audiobook player and subscriptions to series and authors from your own OPDS catalogs.
-
-**[Download OPDS Reader 0.5.51 for Android](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.51-en/OPDS-Reader-0.5.51.apk)**
-
-[Google Play](https://play.google.com/store/apps/details?id=ru.grimsel.opdsreader.play) · [RuStore](https://www.rustore.ru/catalog/app/ru.grimsel.opdsreader)
-
-<img src="store-0.5.51/en-01-library.png" width="23%" alt="library">
-<img src="store-0.5.51/en-02-reading.png" width="23%" alt="reading">
-<img src="store-0.5.51/en-03-series.png" width="23%" alt="series">
-<img src="store-0.5.51/en-04-new-books.png" width="23%" alt="new-books">
-<img src="store-0.5.51/en-05-audio.png" width="23%" alt="audio">
-<img src="store-0.5.51/en-06-search.png" width="23%" alt="search">
-<img src="store-0.5.51/en-07-notes.png" width="23%" alt="notes">
-<img src="store-0.5.51/en-08-catalog.png" width="23%" alt="catalog">
-
-[▶ Watch the promo](https://www.youtube.com/watch?v=QQCL9R0nnug)
 
 ### 🔔 Keep up with the next book
 Follow a series you enjoy. The app periodically checks its connected catalog and collects books it discovers in the New books section. Follow authors too, to see additions to their bibliography.
@@ -50,11 +37,28 @@ Core reading works offline without a mandatory OPDS Reader account. There are no
 
 You add your own books and catalogs; none are preinstalled. Subscriptions require an available OPDS catalog with series or author information. Background check times and notification delivery depend on your network, permissions and Android restrictions. Optional services may require their own account or API key and operate under their own terms. DRM-protected books are not supported.
 
-### What’s new in 0.5.51
+[▶ Watch the promo](https://www.youtube.com/watch?v=vlJr4D0gADc)
 
-- Fixed freezes when syncing large libraries with Mail.ru Cloud.
-- Fixed shifted FB2 illustrations and image edges appearing on the next page.
-- Fixed a crash when closing PDFs.
-- Updated the audiobook player, backup and sync screens.
-- Added button icons and clearer highlighting of selected settings.
-- Simplified the library and subscriptions screens and enlarged bottom navigation labels.
+## What is new in 0.5.52
+
+- New app icon and individual backgrounds for every theme.
+- Amethyst is the default theme for new installations.
+- Improved reading position recovery when reopening a book.
+- Improved network audiobooks: separate WebDAV accounts and better handling of interrupted transfers.
+- The study card Save button stays accessible above the keyboard.
+- Improved connection security for external integrations.
+
+## Screenshots
+
+<p>
+<img src="en-01-library.png" width="240" alt="library">
+<img src="en-02-reading.png" width="240" alt="reading">
+<img src="en-03-series.png" width="240" alt="series">
+<img src="en-04-new-books.png" width="240" alt="new-books">
+<img src="en-05-audio.png" width="240" alt="audio">
+<img src="en-06-search.png" width="240" alt="search">
+<img src="en-07-notes.png" width="240" alt="notes">
+<img src="en-08-catalog.png" width="240" alt="catalog">
+</p>
+
+[Google Play](https://play.google.com/store/apps/details?id=ru.grimsel.opdsreader.play) · [RuStore](https://www.rustore.ru/catalog/app/ru.grimsel.opdsreader) · [Privacy policy](https://grimsel1.github.io/opds-reader-privacy/privacy-en.html)
