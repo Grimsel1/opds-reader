@@ -2,7 +2,7 @@
 
 # OPDS Reader
 
-[Русский](README.md) · [Download 0.5.52 for Android](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.52/OPDS-Reader-0.5.52.apk)
+[Русский](README.md) · [Download 0.5.53 for Android](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.53/OPDS-Reader-0.5.53.apk)
 
 ![OPDS Reader](en-feature-graphic.png)
 
@@ -31,7 +31,7 @@ Save quotes, add notes and tags, and return to the original passage. Export your
 Read EPUB, FB2, TXT, HTML, MOBI, AZW, AZW3, DOCX, RTF, PDF, DjVu, CBZ and CBR. PDF tools include zoom, margin cropping, text recognition, handwritten annotations and supported form filling with export to a copy.
 
 ### ☁️ Move and preserve your library
-Back up books, catalogs, notes and settings. Optionally connect Mail.ru Cloud synchronization. Import supported exports from other readers with a preview and book matching, or use additional integrations for notes and reading records.
+Back up books, catalogs, notes and settings. Optionally sync through Mail.ru Cloud, Google Drive or Yandex Disk. Import supported exports from other readers with a preview and book matching, or use additional integrations for notes and reading records.
 
 Core reading works offline without a mandatory OPDS Reader account. There are no built-in ads or in-app purchases. The interface is available in English and Russian.
 
@@ -39,14 +39,17 @@ You add your own books and catalogs; none are preinstalled. Subscriptions requir
 
 [▶ Watch the promo](https://www.youtube.com/watch?v=vlJr4D0gADc)
 
-## What is new in 0.5.52
+## What is new in 0.5.53
 
-- New app icon and individual backgrounds for every theme.
-- Amethyst is the default theme for new installations.
-- Improved reading position recovery when reopening a book.
-- Improved network audiobooks: separate WebDAV accounts and better handling of interrupted transfers.
-- The study card Save button stays accessible above the keyboard.
-- Improved connection security for external integrations.
+- Sync with Google Drive and Yandex Disk.
+- More reliable cloud exchange and saved reading positions.
+- Pin illustrations and import articles.
+- Vocabulary with context, highlights and review cards.
+- Separate rereads and suggestions from your library.
+- Character voices and editable audio-to-text links.
+- Save quotes and audio bookmarks from notifications.
+- First-launch guidance and optional bold word beginnings.
+- Reading-position exchange with compatible OPDS Progression servers.
 
 ## Screenshots
 
