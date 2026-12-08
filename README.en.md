@@ -2,7 +2,7 @@
 
 # OPDS Reader
 
-[Русский](README.md) · [Download 0.5.53 for Android](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.53/OPDS-Reader-0.5.53.apk)
+[Русский](README.md) · [Download 0.5.54 for Android](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.54/OPDS-Reader-0.5.54.apk)
 
 ![OPDS Reader](en-feature-graphic.png)
 
@@ -39,17 +39,16 @@ You add your own books and catalogs; none are preinstalled. Subscriptions requir
 
 [▶ Watch the promo](https://www.youtube.com/watch?v=vlJr4D0gADc)
 
-## What is new in 0.5.53
+## What is new in 0.5.54
 
-- Sync with Google Drive and Yandex Disk.
-- More reliable cloud exchange and saved reading positions.
-- Pin illustrations and import articles.
-- Vocabulary with context, highlights and review cards.
-- Separate rereads and suggestions from your library.
-- Character voices and editable audio-to-text links.
-- Save quotes and audio bookmarks from notifications.
-- First-launch guidance and optional bold word beginnings.
-- Reading-position exchange with compatible OPDS Progression servers.
+- Added **MultiTTS** as an optional speech engine.
+- Removed duplicate books and repeated notifications from subscription updates, preserving download formats.
+- Fixed voice selection and speech previews.
+- Updated settings, navigation and book details, keeping descriptions, downloads, authors and series together.
+- Added a live text sample to quick appearance settings.
+- Speech options share one icon; play and pause remain separate.
+
+To use MultiTTS, install it separately, add a voice package and choose a voice inside MultiTTS, then select the engine in OPDS Reader.
 
 ## Screenshots
 
