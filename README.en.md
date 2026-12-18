@@ -2,57 +2,76 @@
 
 # OPDS Reader
 
-[Русский](README.md) · [Download 0.5.55 for Android](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.55/OPDS-Reader-0.5.55.apk)
+[Русский](README.md) · [Download 0.5.56 for Android](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.56/OPDS-Reader-0.5.56.apk)
 
 ![OPDS Reader](en-feature-graphic.png)
 
-Keep up with your favorite book series. Follow series and authors: OPDS Reader periodically checks your OPDS catalogs, collects discoveries in New books and notifies you about them.
+Never miss the next book in a favorite series! OPDS Reader checks your OPDS catalogs for new books and automatically organizes your library by author, series and genre.
 
-Read ebooks, listen to audiobooks and manage your personal library in one app.
+Read ebooks, listen to audiobooks and keep your notes in one app.
 
-### 🔔 Keep up with the next book
-Follow stories from the catalogs you connect.
-- Separate subscription lists for series and authors.
-- One feed of discoveries with links to book details.
-- Matching of duplicate catalog entries and books already in your library.
-- Notifications about new books, when enabled on your device.
+### 🔔 Follow your favorite series
+• Follow series and authors: discoveries appear in New Books, with notifications when you allow them.
+• See owned and missing volumes, load available books and choose what to read next.
+• Connect multiple sources; enable new-book tracking separately. Track reading progress, defer a series and record whether the author has completed it.
 
-### 📚 Your books, your order
-Add files from your device or download books from your catalogs. Covers, authors, series, genres, collections, favorites and reading statuses help you stay organized. Book details show descriptions, downloaded and available formats, and links to the author's books and series. Choose which format to read; downloaded files work offline.
-Search titles, authors, book text, quotes, bookmarks and notes. You choose when to build the full-text index, which stays on your device. Track rereads separately and explore suggestions from your own library.
+### 📚 An automatically organized library
+Author and series name variants are grouped when the available information supports a match. Narrative series, shared worlds and publisher lines have separate lists. Browse series and individual books within an author, world or genre. Rules apply to new imports; manual edits are preserved.
+Genres use book metadata. Optional online verification works in the background with pause and cancel, automatic checks and a Wi-Fi-only option.
+Keep app copies or read accessible originals directly. Use covers, collections, favorites and reading states. Book details show descriptions, local and available formats, and the author's books and series. Loaded files are available offline.
 
-### 📖 A page that suits your reading
-Choose fonts, text size, colors, spacing and margins. A live sample in quick settings helps you adjust the page. Turn pages or scroll, navigate the table of contents, open footnotes and use the page map, gestures and volume keys.
-Choose themes with their own backgrounds, including Amethyst, appearance profiles and separate settings for individual books. Pin illustrations and maps for quick access. Save web articles after previewing the extracted content.
+### 📖 Read your way
+Fonts, text size, colors, spacing and margins with a live sample. Choose pages or scrolling, with a table of contents, footnotes, a page map, gestures and volume keys. Themes with their own backgrounds, including Amethyst, profiles and per-book settings. Pin illustrations and maps; save web articles after previewing the content.
 
 ### 🎧 Audiobooks and reading aloud
-Open MP3, M4B and other supported audio formats from files and folders. Use chapters, seeking, speed, bookmarks, a sleep timer and background playback. Connect to Audiobookshelf and WebDAV over HTTPS, link audio to text and edit those links.
-Read text aloud with Android voices, Silero or Supertonic 3. Local models are downloaded separately. MultiTTS is also supported: install it separately, add a voice package and choose a voice inside MultiTTS.
-Quickly adjust the voice, speed and pronunciation. Correct a selected word, use pronunciation dictionaries and assign character voices. Play and pause have a separate button. Save quotes during text-to-speech and audio bookmarks from notifications.
+• MP3, M4B and other supported audio formats from files and folders. A compact player with chapters, seeking, speed, bookmarks, a sleep timer and background playback.
+• Audiobookshelf, HTTPS WebDAV and recordings linked to text.
+• Android voices, Silero, Supertonic 3 and a separately installed MultiTTS engine with configured voices. Local models are downloaded separately.
+• Correct word stress while listening, save pronunciation rules and use character voices. Word highlighting accuracy depends on the engine and timing data.
 
-### ✍️ Notes, vocabulary and study
-Save quotes, notes and tags, then return to the original passage. Keep words with context and mark words as learning or known. Review study cards and export them to Anki. Dictionaries, translation, parallel reading and note export are available.
+### ✍️ Search, notes and learning
+Search titles, authors, series, book text, quotes, bookmarks and notes. Build a full-text index on your device when you choose. Save quotes, tags and words in context, review flashcards and export to Anki. Dictionaries, translation, parallel reading and note export.
 
-### 📄 PDF, comics and more
-Read EPUB, FB2, TXT, HTML, MOBI, AZW, AZW3, DOCX, RTF, PDF, DjVu, CBZ and CBR. PDF tools include zoom, margin cropping, text recognition, handwritten annotations and supported form filling with export to a copy.
+💡 Remember what you have read
+Recall a Series and Who Is This? find characters and events in read passages and open the source excerpt. AI is optional; sending text requires consent.
+
+🔄 Updated chapters and editions
+Check book updates, compare changes and transfer reading positions, notes and audio anchors. The previous file is kept so you can return to it.
+
+### 📄 Formats, PDF and comics
+EPUB, FB2, TXT, HTML, MOBI, AZW, AZW3, DOCX, RTF, PDF, DjVu, CBZ and CBR. PDF tools include zoom, cropping, text recognition, handwriting and supported form filling with export to a copy.
 
 ### ☁️ Backups and synchronization
-Back up books, catalogs, notes and settings. Optionally sync through Mail.ru Cloud, Google Drive or Yandex Disk. Import supported exports from other readers with a preview and book matching. Exchange reading positions through OPDS Progression on compatible servers.
+Mail.ru Cloud, Google Drive and Yandex Disk; book filenames include the title and author. Import supported exports from other readers with a preview. Exchange reading positions through OPDS Progression on compatible servers.
 
-Core reading works offline without a mandatory OPDS Reader account. The app is completely free, with no built-in ads or in-app purchases. The interface is available in English and Russian.
+Completely free, with no built-in ads or paid features. Core reading works offline without a mandatory account. English and Russian interface.
 
-Books and catalogs are not preinstalled. Subscriptions require an available OPDS catalog with series or author information. Background checks and notifications depend on your network, permissions and Android restrictions. External services and voice packages may require an account or key and operate under their own terms. DRM-protected books are not supported.
+Books and catalogs are not preinstalled. Subscriptions and updates depend on catalog data and availability, the network and Android restrictions. External services and voice packages may need a download, account or key. AI can make mistakes. DRM-protected books are not supported.
 
 [▶ Watch the video](https://www.youtube.com/watch?v=vlJr4D0gADc)
 
-## What's new in 0.5.55
+## What's new in 0.5.56
 
-- Genres tab in the library and transparent tabs.
-- Correct audiobook author tags and listening statuses.
-- Reading format picker, Downloaded labels and all available formats.
-- Fixed opening some EPUB files and unified book, author and series search.
-- Faster large libraries and offline embedded covers.
-- Improved Android system bars.
+- The library groups author and series name variants, respects coauthors and volume order. Narrative series, shared worlds and publisher lines have separate lists. Browse series and individual books within authors, worlds and genres. Rules apply to existing and imported books; manual edits are preserved.
+- Readable genres and subgenres, with science fiction, fantasy, mysteries and thrillers separate. More genres are recognized. Books and ordinary documents are distinguished by content, not just file format.
+- Optional genre verification: start manually or enable automatic checks, optionally on Wi-Fi only. It needs internet and can take time, continues in the background, and supports pause, resume and cancel. Completed checks of unchanged books are not repeated; unresolved books have a separate retry.
+- Series composition: owned and missing books, the next volume, reading progress, deferred series and a separate author-completion mark.
+- Multiple sources per series: replace or add catalogs. Bindings survive restarts; network errors preserve the previous composition. New-book tracking is separate; existing subscriptions are recognized and retained.
+- Download entire series or missing volumes: all available formats, files already loaded in the selected format, counts of required downloads and format substitutions. Covers, per-book and overall progress, queue and stop action are shown. Repeating downloads or retrying after errors does not create extra jobs.
+- Improved duplicate matching across the library, catalogs and series, including title and volume-number variants. Additional formats are retained; genuine zero and fractional volumes, collections and excerpts are not merged with other books.
+- New-book checks resume from their saved position after interruptions. Existing books and repeated checks do not create duplicate news or notifications.
+- Updated chapters and editions: notifications, text comparisons, transfer of position, quotes, bookmarks and audio anchors. Return to the previous file with its saved reading position and notes.
+- Recall a series and identify characters using already-read passages, with links to the source. AI is optional.
+- Compact word, sentence and paragraph selection: main actions remain visible, others expand through More. Correct pronunciation while listening, preview it and save a rule for one book or all books.
+- Word highlighting for Silero, Supertonic and compatible Android voices. MultiTTS highlighting is prepared in the background without delaying playback; the required language data is downloaded separately.
+- Compact audiobook player, chapter list, file actions and audio bookmarks. Fixes for audiobook authors, voice selection and Google translation startup.
+- Library filters, including Audio, survive switching tabs and returning from an author's or series' books. Corrected author and series filter labels.
+- Covers recovered from book files and matching catalogs, with retries after temporary network failures. Lower memory use in large libraries and series downloads. Removed redundant library processing and repeated processing of damaged files. Lists keep their scroll positions during updates; search keeps focus while typing.
+- Restored the compact library header, reduced bottom navigation height, fixed clipped labels and mid-word wrapping. Consistent list sizes throughout the app.
+- Import copies into the app or read originals directly. The app requests the access it needs; choosing originals never silently creates a copy. Full-text search uses less storage.
+- Readable cloud book filenames include the title and author.
+- Fixed continuation searches, the retry button and series composition, including books without download links. All pages are considered; incomplete checks do not replace successful results.
+- Better OPDS 1 and 2 compatibility: search, genre filters, paging and catalog discovery through server links. Empty responses preserve previous results.
 
 ## Screenshots
 
