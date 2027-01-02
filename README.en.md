@@ -2,7 +2,7 @@
 
 # OPDS Reader
 
-[Русский](README.md) · [Download](https://github.com/Grimsel1/opds-reader/releases/tag/v0.5.58-en)
+[Русский](README.md) · [Download](https://github.com/Grimsel1/opds-reader/releases/tag/v0.5.59-en)
 
 ![OPDS Reader](en-0.5.58-feature.png)
 
@@ -55,14 +55,14 @@ Free, no ads or paid features. Offline reading without a mandatory account. Engl
 
 For phones, choose **phones** (ARM64 and ARM32). Separate **arm64**, **arm32**, **x86**, **x86_64** and universal APKs are also available. The standalone package is `ru.grimsel.opdsreader.standalone`; update it with an APK signed by the same certificate. When moving from the old `ru.polka.reader`, export a backup first and restore it in the new installation.
 
-- [OPDS-Reader-0.5.58-phones.apk](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.58/OPDS-Reader-0.5.58-phones.apk)
-- [OPDS-Reader-0.5.58-arm64.apk](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.58/OPDS-Reader-0.5.58-arm64.apk)
-- [OPDS-Reader-0.5.58-arm32.apk](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.58/OPDS-Reader-0.5.58-arm32.apk)
-- [OPDS-Reader-0.5.58-x86_64.apk](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.58/OPDS-Reader-0.5.58-x86_64.apk)
-- [OPDS-Reader-0.5.58-x86.apk](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.58/OPDS-Reader-0.5.58-x86.apk)
-- [OPDS-Reader-0.5.58.apk](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.58/OPDS-Reader-0.5.58.apk)
+- [OPDS-Reader-0.5.59-phones.apk](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.59/OPDS-Reader-0.5.59-phones.apk)
+- [OPDS-Reader-0.5.59-arm64.apk](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.59/OPDS-Reader-0.5.59-arm64.apk)
+- [OPDS-Reader-0.5.59-arm32.apk](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.59/OPDS-Reader-0.5.59-arm32.apk)
+- [OPDS-Reader-0.5.59-x86_64.apk](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.59/OPDS-Reader-0.5.59-x86_64.apk)
+- [OPDS-Reader-0.5.59-x86.apk](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.59/OPDS-Reader-0.5.59-x86.apk)
+- [OPDS-Reader-0.5.59.apk](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.59/OPDS-Reader-0.5.59.apk)
 
-[SHA256SUMS.txt](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.58/SHA256SUMS.txt) · Android 8.0+
+[SHA256SUMS.txt](https://github.com/Grimsel1/opds-reader/releases/download/v0.5.59/SHA256SUMS.txt) · Android 8.0+
 
 ## Feedback and terms
 
